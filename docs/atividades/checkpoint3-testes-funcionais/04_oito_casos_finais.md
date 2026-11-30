@@ -43,7 +43,7 @@
 
 ---
 
-## CT-02 — Informações insuficientes bloqueiam a formalização
+## CT-02 — Faltam o problema e o atendimento solicitado
 
 **Vínculo:** RF002 e HU002. **Origem/decisão:** IA / **CORRIGIR**.  
 **Técnica:** partição de equivalência negativa (relato sem descrição do problema e sem pedido de atendimento).  
@@ -242,7 +242,7 @@
 | Caso | Classe/caminho | Comportamento principal | RF/HU principais | Decisão de revisão |
 |---|---|---|---|---|
 | CT-01 | Positivo | Registro confirmado e protocolo único | RF002, RF003, HU002 | IA: MANTER |
-| CT-02 | Negativo | Relato semanticamente insuficiente | RF002, HU002 | IA: CORRIGIR |
+| CT-02 | Negativo | Sem descrição do problema e do atendimento pedido | RF002, HU002 | IA: CORRIGIR |
 | CT-03 | Alternativo | Correção de informação revogada | RF002, RF009, RNF007 | IA: MANTER + refinamento |
 | CT-04 | Positivo/integração | Classificação e **disponibilidade efetiva** no destino | RF008, RF010, HU008 | IA: CORRIGIR |
 | CT-05 | Integridade | Preservação de fatos, negação e incerteza | RF009, RNF007 | IA: CORRIGIR |

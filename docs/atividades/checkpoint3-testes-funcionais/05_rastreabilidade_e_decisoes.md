@@ -8,7 +8,7 @@ A matriz parte da **versão aprimorada** de [04_oito_casos_finais.md](04_oito_ca
 |---|---|---|---|
 | RF002, HU002 | **CT-01/E1–E2** | Ficha revisável, aprovação e registro | [Especificação](../../especificacao-requisitos.md), [sequência 03](../../apresentacao/diagramas/03_sequencia.md), [tela 04](../../apresentacao/telas/04_protocolo.png) |
 | RF003, HU002 | **CT-01/E2–E4** | Protocolo pós-confirmação, vínculo e unicidade | RF003, diagrama 01 (Demanda/protocolo), sequência 03 |
-| RF002, HU002 | **CT-02/E1–E2** | Entrada sem problema/pedido identificado | RF002, [fluxo de dados faltantes 04](../../apresentacao/diagramas/04_multiagentes_tools.md) |
+| RF002, HU002 | **CT-02/E1–E2** | Faltam a descrição do problema e o atendimento solicitado | RF002, [fluxo de dados faltantes 04](../../apresentacao/diagramas/04_multiagentes_tools.md) |
 | RF003, sequência 03 | **CT-02/E3** | Ausência de protocolo sem formalização | RF003, sequência 03 |
 | RF002, RF009, RNF007, HU002 | **CT-03/E1–E4** | Corrigir informação revogada, preservar fatos e não registrar antecipadamente | RF002/RF009/RNF007; sequência 03; [tela 03](../../apresentacao/telas/03_revisao.png) |
 | RF008, catálogo | **CT-04/E1–E2** | Classificar lixo/limpeza e sugerir COMURG | RF008; [catálogo demonstrativo](../../orgaos-competentes.md) |
