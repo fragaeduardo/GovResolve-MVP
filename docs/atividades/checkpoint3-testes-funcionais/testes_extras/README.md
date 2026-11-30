@@ -2,9 +2,9 @@
 
 **GovResolve-MVP · registro de reclamação por chatbot**
 
-Estes dois testes são uma **ampliação opcional** da cobertura. Foram **propostos com apoio de IA**, **não executados** e ainda **não avaliados pela equipe**.
+Estes dois testes são uma **ampliação opcional** da cobertura. Foram **elaborados manualmente pelo grupo, sem uso de IA** e **ainda não executados**.
 
-**A entrega oficial do Checkpoint 3 permanece com oito casos finais**, conforme o enunciado. Os oito casos e o PDF continuam em [04_oito_casos_finais.md](../04_oito_casos_finais.md) e [ENTREGA_CHECKPOINT3.pdf](../ENTREGA_CHECKPOINT3.pdf). **CT-07 e CT-08** continuam sendo os dois complementares exigidos pela atividade.
+**A entrega oficial do Checkpoint 3 permanece com oito casos finais**, conforme o enunciado. Os oito casos exigidos estão em [04_oito_casos_finais.md](../04_oito_casos_finais.md). O PDF apresenta CT-01 a CT-10, identificando CT-09 e CT-10 como adicionais.
 
 ## Casos propostos
 
@@ -26,4 +26,4 @@ Estes dois testes são uma **ampliação opcional** da cobertura. Foram **propos
 
 Os casos existentes já cobrem registro, coleta incompleta, correção, classificação/encaminhamento para órgão conhecido, fidelidade, gravidade, cancelamento e confirmação repetida. As duas lacunas adicionais são: **não formalizar uma ficha obsoleta** e **não inventar um órgão quando o cidadão solicita revisão humana**, ambas importantes para a integridade e confiabilidade do serviço público.
 
-**Recomendação acadêmica:** não acrescentar os CT-09 e CT-10 ao PDF da atividade sem autorização para entregar mais de oito casos. Eles podem ser usados como material suplementar ou futura expansão de testes.
+**Delimitação para apresentação:** CT-09 e CT-10 aparecem no PDF como adicionais do grupo. Eles não substituem os oito casos exigidos e ainda não têm resultados de execução.

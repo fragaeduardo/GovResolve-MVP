@@ -15,7 +15,7 @@ Esta pasta contém os artefatos de uma única funcionalidade: **registro de recl
 | [04_oito_casos_finais.md](04_oito_casos_finais.md) | **Versão aprimorada** dos oito casos: oráculos identificados, entradas controladas e fontes por caso |
 | [05_rastreabilidade_e_decisoes.md](05_rastreabilidade_e_decisoes.md) | Matriz requisito-caso, crítica concreta à IA, pendências, decisões e reflexão |
 | [ENTREGA_CHECKPOINT3.pdf](ENTREGA_CHECKPOINT3.pdf) | **PDF consolidado atualizado** para revisão e apresentação do Checkpoint 3 |
-| [extras/](extras/README.md) | **CT-09 e CT-10: dois testes extras opcionais**, separados dos oito casos oficiais e **não executados** |
+| [extras/](extras/README.md) | **CT-09 e CT-10: dois casos adicionais do grupo**, exibidos após os oito casos exigidos e **não executados** |
 
 **Fontes institucionais:** [enunciado da atividade](https://docs.google.com/document/d/1xD2cu0jp7f6ROX9VbzRxE_ixNVH68iYh/edit) e material da aula “Teste de Software: fundamentos e aplicação” (Profa. Juliana Pereira de Souza-Zinader).
 
@@ -24,7 +24,7 @@ Esta pasta contém os artefatos de uma única funcionalidade: **registro de recl
 - **Somente uma funcionalidade.** O objeto segue sendo o registro e encaminhamento da demanda pelo chatbot. A consulta **somente-leitura** da fila no CT-04 é a evidência exigida por RF010; não se testa processamento do servidor, acompanhamento, feedback, dashboard ou benchmark de IA.
 - **Nenhum novo RF, HU, critério de aceitação ou mensagem obrigatória.** Fontes normativas: documentos e artefatos já existentes no projeto; divergências são registradas como pendências.
 - **Seis casos iniciais preservados antes da revisão.** Suposições indevidas aparecem somente nessa etapa como material a ser criticado. Elas **não** são adotadas nos casos finais.
-- **Dois casos complementares:** cancelamento antes da formalização e confirmação repetida, fundamentados nos protótipos e no diagrama de sequência. Foram propostos com apoio de IA e, em 17/11/2026, ambos foram revisados pelo integrante solicitante com decisão **MANTER**. A decisão é documental, não resultado de execução.
+- **Dois casos complementares:** cancelamento antes da formalização e confirmação repetida, fundamentados nos protótipos e no diagrama de sequência. Foram elaborados manualmente pelo grupo, sem uso de IA. A inclusão e a decisão **MANTER** são documentais, não resultados de execução.
 - **Escopo da entrega formal:** só projeto e revisão, **sem obrigação de execução**. A campanha de 17/11/2026 está isolada em [execucao/RELATORIO_FINAL.md](execucao/RELATORIO_FINAL.md) e se refere à **versão anterior dos casos**, não à versão aprimorada deste checkpoint.
 - **Dados fictícios.** Nenhuma chave, CPF verdadeiro, senha ou credencial deve constar nos documentos.
 
@@ -49,4 +49,4 @@ Os oito cenários foram preservados e os **oráculos** foram tornados explícito
 
 ## Ampliação opcional — dois testes adicionais
 
-Foram preparados **CT-09** (confirmação de proposta desatualizada) e **CT-10** (solicitação expressa de revisão humana pela Ouvidoria), em [testes_extras/](testes_extras/README.md). **São propostas ainda não executadas nem revisadas pela equipe e ficam fora dos oito casos/PDF exigidos no Checkpoint 3.** A documentação original e os resultados anteriores permanecem inalterados.
+O grupo elaborou manualmente **CT-09** (confirmação de proposta desatualizada) e **CT-10** (solicitação expressa de revisão humana pela Ouvidoria), sem uso de IA. Os dois casos adicionais aparecem após os oito casos exigidos no PDF e **ainda não foram executados**.

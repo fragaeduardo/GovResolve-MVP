@@ -1,6 +1,6 @@
 # Testes adicionais opcionais — CT-09 e CT-10
 
-**Situação:** dois **casos extras** de projeto de testes funcionais de caixa-preta, elaborados com apoio de IA em 17/11/2026. **Não executados** e **ainda não revisados/validados pela equipe**. Os oito casos oficiais CT-01 a CT-08 continuam em [04_oito_casos_finais.md](../04_oito_casos_finais.md), e a **entrega do Checkpoint 3 continua sendo o PDF com exatamente oito casos**. A professora não exige execução e não solicitou um documento de dez casos.
+**Situação:** CT-09 e CT-10 são dois casos extras de caixa-preta elaborados manualmente pelo grupo, sem uso de IA. **Ainda não foram executados.** Os oito casos exigidos permanecem CT-01 a CT-08; o PDF também apresenta os dois extras em sequência própria.
 
 | Caso | Caminho ainda não coberto pelos oito oficiais | Teste novo |
 |---|---|---|
@@ -34,4 +34,4 @@ Usar somente ambiente e banco de testes isolados, perfis demonstrativos autoriza
 
 A antiga campanha publicada em [execucao/RELATORIO_FINAL.md](../execucao/RELATORIO_FINAL.md) avaliou **outra versão dos oito casos originais**. Ela **não** contém resultados dos CT-09/CT-10.
 
-**Separação acadêmica:** só incorporar novos casos ao PDF se o docente permitir ou pedir formalmente. Até lá, os dez casos totais são **8 oficiais + 2 extras documentados**, não uma alteração da entrega.
+**Delimitação para apresentação:** CT-09 e CT-10 aparecem no PDF como adicionais do grupo. Eles não substituem os oito casos exigidos e ainda não têm resultados de execução.

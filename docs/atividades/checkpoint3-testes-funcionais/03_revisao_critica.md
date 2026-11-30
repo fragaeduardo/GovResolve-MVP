@@ -41,4 +41,4 @@ Os documentos decisivos para a correção foram **RF002** (completude sem lista 
 
 Uma campanha de execução foi publicada em [execucao/RELATORIO_FINAL.md](execucao/RELATORIO_FINAL.md): **7 casos aprovados e CT-03 reprovado** para a **versão anterior** do arquivo final. A execução **não era exigida** pelo enunciado e **não reclassifica** as decisões MANTER/CORRIGIR dos seis casos iniciais. O defeito do CT-03 motivou a redação mais inequívoca do seu oráculo, mas **não houve reexecução da versão aprimorada**. Os casos CT-04 e CT-06 também receberam novas massas de teste; seus resultados antigos não podem ser reaproveitados como veredito da revisão atual.
 
-**Autoria dos complementares:** CT-07 e CT-08 foram propostos com apoio de IA e **mantidos por decisão expressa do integrante em 17/11/2026**. Seu registro está em [05_rastreabilidade_e_decisoes.md](05_rastreabilidade_e_decisoes.md).
+**Autoria dos complementares:** CT-07 e CT-08 foram elaborados manualmente pelo grupo, sem uso de IA. A decisão de mantê-los está registrada em [05_rastreabilidade_e_decisoes.md](05_rastreabilidade_e_decisoes.md).

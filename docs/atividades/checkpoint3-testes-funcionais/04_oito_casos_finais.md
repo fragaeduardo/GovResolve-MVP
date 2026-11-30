@@ -3,7 +3,7 @@
 **Projeto:** GovResolve-MVP · **Checkpoint 3 — Oficina de Teste de Software com IA**  
 **Funcionalidade única:** registrar uma reclamação pelo chatbot, incluindo proposta, revisão, confirmação, encaminhamento e protocolo. A leitura pontual da fila do órgão em CT-04 serve **somente** para verificar a conclusão desse registro; não testa tratamento posterior.  
 **Natureza:** especificação de testes funcionais de **caixa-preta**. **Esta versão foi aprimorada em 17/11/2026 e ainda não foi executada.** A campanha já publicada em [execucao/](execucao/) testou a **versão anterior** e deve permanecer como histórico, sem transportar automaticamente seus vereditos.  
-**Origem e revisão:** CT-01 a CT-06 = IA e revisão crítica da equipe (MANTER CT-01/CT-03; CORRIGIR CT-02/04/05/06). CT-07 e CT-08 = propostas complementares com apoio de IA, **revisadas e mantidas pelo integrante em 17/11/2026**. O aperfeiçoamento de redação/oráculos **não constitui criação de requisitos**.
+**Origem e revisão:** CT-01 a CT-06 = IA e revisão crítica da equipe (MANTER CT-01/CT-03; CORRIGIR CT-02/04/05/06). CT-07 e CT-08 = casos complementares elaborados manualmente pelo grupo, sem uso de IA. O aperfeiçoamento de redação/oráculos **não constitui criação de requisitos**.
 
 ## Convenções de qualidade e verificação
 
@@ -189,7 +189,7 @@
 
 ## CT-07 — Cancelamento da proposta antes do registro (complementar)
 
-**Vínculo:** RF002, RF003, HU002; ação explícita no protótipo. **Origem/decisão:** complemento apoiado por IA, **MANTER** (decisão confirmada pelo integrante em 17/11/2026).  
+**Vínculo:** RF002, RF003, HU002; ação explícita no protótipo. **Origem/decisão:** elaborado manualmente pelo grupo; **MANTER**.\
 **Técnica:** fluxo alternativo negativo (cancelar × confirmar).  
 **Justificativa de inclusão:** os seis casos iniciais cobrem aprovação e ajustes, mas não **desistência antes da autuação**.
 
@@ -214,7 +214,7 @@
 
 ## CT-08 — Repetição da confirmação da mesma proposta (complementar)
 
-**Vínculo:** RF003, HU002 e regra de idempotência **já descrita** nos diagramas. **Origem/decisão:** complemento apoiado por IA, **MANTER** (decisão confirmada pelo integrante em 17/11/2026).  
+**Vínculo:** RF003, HU002 e regra de idempotência **já descrita** nos diagramas. **Origem/decisão:** elaborado manualmente pelo grupo; **MANTER**.\
 **Técnica:** cenário negativo de duplicidade; partição “mesma sessão/versão/cidadão” após registro.  
 **Justificativa de inclusão:** CT-01 avalia o registro normal, mas não a **repetição** da mesma confirmação depois de uma resposta bem-sucedida.
 

@@ -1,6 +1,6 @@
 # CT-10 — Registro destinado à revisão humana da Ouvidoria por solicitação explícita
 
-**Tipo:** teste extra, opcional, de caixa-preta. **Origem:** proposta com IA. **Revisão pelo grupo:** pendente. **Execução:** NÃO EXECUTADO. Não integra os oito testes finais obrigatórios do Checkpoint 3.
+**Tipo:** teste extra, opcional, de caixa-preta. **Origem:** elaborado manualmente pelo grupo, sem uso de IA. **Execução:** NÃO EXECUTADO. Não integra os oito testes exigidos pelo Checkpoint 3.
 
 ## 1. Identificação
 

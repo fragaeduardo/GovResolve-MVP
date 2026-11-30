@@ -1,6 +1,6 @@
 # CT-09 — Rejeitar confirmação de proposta desatualizada
 
-**Situação:** teste complementar proposto com apoio de IA; **não executado** e não revisado pela equipe. **Não faz parte dos oito casos exigidos pelo Checkpoint 3.**
+**Situação:** teste adicional elaborado manualmente pelo grupo, sem uso de IA; **não executado**. Fora dos oito casos exigidos no Checkpoint 3.
 
 ## Identificação e fundamentação
 

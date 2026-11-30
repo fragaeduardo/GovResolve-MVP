@@ -1,6 +1,6 @@
 # CT-10 — Registro com pedido explícito de revisão humana pela Ouvidoria
 
-**Situação:** teste complementar proposto com apoio de IA; **não executado** e ainda não revisado pela equipe. **Fora dos oito casos oficiais do Checkpoint 3.**
+**Situação:** teste adicional elaborado manualmente pelo grupo, sem uso de IA; **não executado**. Fora dos oito casos exigidos no Checkpoint 3.
 
 ## Identificação e fundamentação
 

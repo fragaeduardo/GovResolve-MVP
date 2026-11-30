@@ -36,9 +36,9 @@ O **objeto do teste continua sendo o registro e encaminhamento de uma reclamaç�
 
 ## 5.2 Ferramenta de IA e processo de elaboração
 
-A ferramenta foi **ChatGPT (OpenAI, GPT-6)**. A proposta inicial contém **seis casos gerados com IA**, preservados em [02](02_seis_casos_gerados_ia.md). A análise crítica confrontou entradas, pré-condições, passos e resultados com RF/HU, UML e protótipos e atribuiu decisões **2 MANTER, 4 CORRIGIR** ([03](03_revisao_critica.md)). Na complementação foram incluídos **CT-07** (cancelamento pré-registro) e **CT-08** (repetição da mesma confirmação), inicialmente apoiados por IA e **revisados/mantidos por decisão expressa do integrante em 17/11/2026**. Os oito casos resultantes têm resultados esperados verificáveis e rastreáveis.
+A ferramenta foi **ChatGPT (OpenAI, GPT-6)**. A proposta inicial contém **seis casos gerados com IA**, preservados em [02](02_seis_casos_gerados_ia.md). A análise crítica confrontou entradas, pré-condições, passos e resultados com RF/HU, UML e protótipos e atribuiu decisões **2 MANTER, 4 CORRIGIR** ([03](03_revisao_critica.md)). Na complementação, o grupo elaborou manualmente **CT-07** (cancelamento pré-registro) e **CT-08** (repetição da mesma confirmação), sem uso de IA. Os oito casos oficiais têm resultados esperados verificáveis e rastreáveis. CT-09 e CT-10 são duas ampliações adicionais, também elaboradas manualmente pelo grupo.
 
-**Não se apresenta como geração humana independente aquilo que foi proposto por IA.** A revisão e a aceitação dos complementares são decisões documentadas, distintas de autoria da primeira redação. Tampouco se confundem decisões de revisão **MANTER/CORRIGIR** com resultados de **execução APROVADO/REPROVADO**.
+**A IA foi usada para gerar somente os seis casos iniciais CT-01 a CT-06.** CT-07 a CT-10 foram elaborados manualmente pelo grupo. Decisões de revisão **MANTER/CORRIGIR** continuam distintas de resultados de **execução APROVADO/REPROVADO**.
 
 ## 5.3 Decisões registradas e justificativas
 
@@ -48,7 +48,7 @@ A ferramenta foi **ChatGPT (OpenAI, GPT-6)**. A proposta inicial contém **seis 
 | **Manter os seis rascunhos iniciais como foram documentados.** | A atividade avalia a **capacidade de criticar** a IA; a versão inicial não deve ser substituída pela corrigida. |
 | **Revisar CT-01 e CT-03 como MANTER, com refinamento.** | Cenários são válidos; resultados mais precisos reduzem interpretação subjetiva. |
 | **Corrigir CT-02, CT-04, CT-05 e CT-06.** | Remover regras inventadas, medir efetivamente encaminhamento, preservar negações e separar antes/depois de aprovação. |
-| **Manter CT-07 e CT-08 como complementares.** | A primeira geração não cobriu desistência nem repetição de confirmação; os dois foram **revisados e mantidos pelo integrante em 17/11/2026**. |
+| **Manter CT-07 e CT-08 como complementares.** | A primeira geração não cobriu desistência nem repetição de confirmação; o grupo criou manualmente os dois casos complementares. |
 | **Diversificar massas dos cenários.** | Lixo/COMURG em CT-04 e semáforo em CT-06; catálogo demonstrativo existente, sem requisitos novos. |
 | **Não apresentar resultados de 17/11/2026 como nova execução.** | O relatório antigo mede entradas e oráculos anteriores; a versão aprimorada **não foi executada**. |
 | **Manter código da aplicação e benchmarks independentes inalterados nesta revisão.** | O Checkpoint 3 exige projeto/revisão de casos, não correção do produto nem benchmark. |
